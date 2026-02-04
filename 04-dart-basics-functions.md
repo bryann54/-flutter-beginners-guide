@@ -1,4 +1,4 @@
-# 🎯 Dart Basics - Functions & Control Flow
+# Dart Basics - Functions & Control Flow
 
 ## What Are Functions?
 
@@ -18,11 +18,11 @@ Think of a function as a **recipe** or a **machine**:
 │    [Mix, Bake]      │
 │                     │
 │  Result →           │
-│    [Cake! 🎂]       │
+│    [Cake!]       │
 └─────────────────────┘
 ```
 
-## 🎮 Your First Function
+## Your First Function
 
 ```dart
 void main() {
@@ -42,7 +42,7 @@ void sayHello() {
 - `()` - Parameters (empty here, no inputs needed)
 - `{}` - Function body (what it does)
 
-### Try It! 🎯
+### Try It! 
 
 ```dart
 void main() {
@@ -57,7 +57,7 @@ void greet() {
 // Prints "Welcome to Flutter!" three times!
 ```
 
-## 📥 Functions with Parameters (Inputs)
+## Functions with Parameters (Inputs)
 
 Functions can take inputs to work with:
 
@@ -88,9 +88,11 @@ void main() {
 void introduce(String name, int age) {
   print('My name is $name and I am $age years old.');
 }
+//my name is Alice and I am 25 years old.
+//my name is Bob and I am 30 years old.
 ```
 
-## 📤 Functions that Return Values
+## Functions that Return Values
 
 Some functions give you back a result:
 
@@ -140,7 +142,7 @@ void main() {
 }
 ```
 
-## 🎨 Arrow Functions (Short Syntax)
+## Arrow Functions (Short Syntax)
 
 For simple functions, use arrow syntax:
 
@@ -167,7 +169,7 @@ void main() {
 }
 ```
 
-## 🔧 Optional Parameters
+## Optional Parameters
 
 ### Optional Positional Parameters
 
@@ -222,7 +224,7 @@ createUser(
 );
 ```
 
-## 🔄 If-Else Statements (Making Decisions)
+## If-Else Statements (Making Decisions)
 
 ```dart
 void main() {
@@ -315,7 +317,7 @@ void main() {
 }
 ```
 
-## 🔁 Loops (Repeating Actions)
+## Loops (Repeating Actions)
 
 ### For Loop (Count-based)
 
@@ -422,7 +424,7 @@ void main() {
 }
 ```
 
-## 🎯 Break and Continue
+## Break and Continue
 
 ### Break (Exit Loop)
 
@@ -452,7 +454,7 @@ void main() {
 }
 ```
 
-## 🔀 Switch Statements
+## Switch Statements
 
 Better than lots of if-else for specific values:
 
@@ -462,14 +464,14 @@ void main() {
   
   switch (day) {
     case 'Monday':
-      print('Start of work week 😴');
+      print('Start of work week ');
       break;
     case 'Friday':
-      print('Almost weekend! 🎉');
+      print('Almost weekend! ');
       break;
     case 'Saturday':
     case 'Sunday':
-      print('Weekend! 🏖️');
+      print('Weekend! ');
       break;
     default:
       print('Regular day');
@@ -477,20 +479,20 @@ void main() {
 }
 ```
 
-## 🎮 Practice Exercises
+## Practice Exercises
 
 ### Exercise 1: Temperature Checker
 
 ```dart
 void checkTemperature(double temp) {
   if (temp > 30) {
-    print('It\'s hot! 🔥');
+    print('It\'s hot! ');
   } else if (temp > 20) {
-    print('Nice weather! ☀️');
+    print('Nice weather! ');
   } else if (temp > 10) {
-    print('A bit cool 🍂');
+    print('A bit cool ');
   } else {
-    print('It\'s cold! ❄️');
+    print('It\'s cold! ');
   }
 }
 
@@ -556,7 +558,7 @@ void main() {
 }
 ```
 
-## 🎯 Ternary Operator (Short If-Else)
+## Ternary Operator (Short If-Else)
 
 ```dart
 // Long way
@@ -579,7 +581,7 @@ void main() {
 
 **Syntax:** `condition ? valueIfTrue : valueIfFalse`
 
-## 🎯 What You Learned
+## What You Learned
 
 ✅ Functions organize code into reusable blocks  
 ✅ Parameters pass data into functions  
@@ -589,14 +591,14 @@ void main() {
 ✅ Break exits loops, continue skips iterations  
 ✅ Switch handles multiple specific cases  
 
-## 🚀 Ready for Classes?
+## Ready for Classes?
 
 You now know how to organize code with functions and control its flow. Next, we'll learn about classes - the blueprint for creating objects!
 
-👉 **[Continue to Lesson 5: Classes & Objects](./05-dart-basics-classes.md)**
+ **[Continue to Lesson 5: Classes & Objects](./05-dart-basics-classes.md)**
 
 ---
 
 **Next Lesson:** [Classes & Objects](./05-dart-basics-classes.md) ⏱️ 30 min
 
-**Great progress!** 🌟
+**Great progress!** 
