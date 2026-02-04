@@ -21,25 +21,25 @@ By the end of this guide, you'll be able to:
 Start at 1 and work your way through. Each lesson builds on the previous one!
 
 ###  Part 1: The Basics
-1. [What is Flutter & Dart?](./01-what-is-flutter-dart.md) ⏱️ 10 min
-2. [Setting Up Your Development Environment](./02-setup-environment.md) ⏱️ 20 min
-3. [Dart Basics - Variables & Types](./03-dart-basics-variables.md) ⏱️ 30 min
-4. [Dart Basics - Functions & Control Flow](./04-dart-basics-functions.md) ⏱️ 30 min
-5. [Dart Basics - Classes & Objects](./05-dart-basics-classes.md) ⏱️ 30 min
+1. [What is Flutter & Dart?](./01-what-is-flutter-dart.md)  10 min
+2. [Setting Up Your Development Environment](./02-setup-environment.md)  20 min
+3. [Dart Basics - Variables & Types](./03-dart-basics-variables.md)  30 min
+4. [Dart Basics - Functions & Control Flow](./04-dart-basics-functions.md)  30 min
+5. [Dart Basics - Classes & Objects](./05-dart-basics-classes.md)  30 min
 
 ### Part 2: Building UIs
-6. [Your First Flutter App](./06-first-flutter-app.md) ⏱️ 30 min
-7. [Understanding Widgets](./07-understanding-widgets.md) ⏱️ 40 min
-8. [Layout & Styling](./08-layout-styling.md) ⏱️ 45 min
-9. [Making Apps Interactive](./09-interactivity.md) ⏱️ 45 min
-10. [Lists & Scrolling](./10-lists-scrolling.md) ⏱️ 40 min
+6. [Your First Flutter App](./06-first-flutter-app.md)  30 min
+7. [Understanding Widgets](./07-understanding-widgets.md)  40 min
+8. [Layout & Styling](./08-layout-styling.md)  45 min
+9. [Making Apps Interactive](./09-interactivity.md)  45 min
+10. [Lists & Scrolling](./10-lists-scrolling.md)  40 min
 
 ### Part 3: Real-World Skills
-11. [Navigation Between Screens](./11-navigation.md) ⏱️ 40 min
-12. [Forms & User Input](./12-forms-input.md) ⏱️ 40 min
-13. [Working with Data](./13-working-with-data.md) ⏱️ 45 min
-14. [Your First Complete App](./14-first-complete-app.md) ⏱️ 60 min
-15. [Next Steps & Resources](./15-next-steps.md) ⏱️ 15 min
+11. [Navigation Between Screens](./11-navigation.md)  40 min
+12. [Forms & User Input](./12-forms-input.md)  40 min
+13. [Working with Data](./13-working-with-data.md)  45 min
+14. [Your First Complete App](./14-first-complete-app.md)  60 min
+15. [Next Steps & Resources](./15-next-steps.md)  15 min
 
 ## How to Use This Guide
 
